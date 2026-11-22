@@ -1,0 +1,967 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TANGKAL visual identity and app icon case study by Palti Sinaga.">
+  <title>TANGKAL</title>
+  <style is:inline>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: #f4f3ef;
+      color: #151515;
+      font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    .page { overflow: hidden; }
+    .wrap { width: min(1280px, calc(100% - 48px)); margin: 0 auto; }
+    .section { padding: 112px 0; }
+    .kicker {
+      margin: 0 0 20px;
+      font-size: 12px;
+      line-height: 1;
+      font-weight: 800;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    .kicker.light { color: rgba(255,255,255,.62); }
+    .display {
+      margin: 0;
+      font-size: clamp(54px, 7.5vw, 118px);
+      line-height: .9;
+      letter-spacing: -.065em;
+      font-weight: 760;
+    }
+    .section-title {
+      margin: 0;
+      max-width: 940px;
+      font-size: clamp(40px, 5vw, 76px);
+      line-height: .98;
+      letter-spacing: -.05em;
+      font-weight: 720;
+    }
+    .lead {
+      margin: 0;
+      max-width: 680px;
+      color: #6d6d68;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    .light-text { color: rgba(255,255,255,.74); }
+    .hero {
+      min-height: 92vh;
+      background: #ed1c24;
+      color: white;
+      position: relative;
+      display: grid;
+      align-items: end;
+    }
+    .hero-inner {
+      padding: 88px 0 76px;
+      position: relative;
+      z-index: 2;
+    }
+    .archive-back {
+      display: inline-block;
+      margin-bottom: 32px;
+      font-size: 14px;
+      font-weight: 620;
+      text-underline-offset: .2em;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(320px, .85fr);
+      gap: 72px;
+      align-items: end;
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(78px, 12vw, 188px);
+      line-height: .78;
+      letter-spacing: -.085em;
+      font-weight: 820;
+    }
+    .hero-sub {
+      margin: 28px 0 0;
+      font-size: clamp(18px, 2vw, 28px);
+      font-weight: 620;
+      letter-spacing: -.025em;
+    }
+    .hero-copy {
+      margin: 0 0 8px;
+      max-width: 500px;
+      font-size: 16px;
+      line-height: 1.7;
+      color: rgba(255,255,255,.77);
+    }
+    .hero-icon {
+      position: absolute;
+      right: 4vw;
+      top: 6vh;
+      width: min(38vw, 520px);
+      transform: rotate(4deg);
+      filter: drop-shadow(0 28px 60px rgba(80,0,0,.18));
+      opacity: .98;
+    }
+    .hero-rule {
+      height: 1px;
+      margin: 42px 0 26px;
+      background: rgba(255,255,255,.27);
+    }
+    .hero-meta {
+      display: flex;
+      gap: 34px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      font-weight: 700;
+      color: rgba(255,255,255,.63);
+    }
+    .intro {
+      background: #fff;
+    }
+    .intro-grid {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 96px;
+      align-items: start;
+    }
+    .intro-copy {
+      display: grid;
+      gap: 22px;
+    }
+    .intro-copy p {
+      margin: 0;
+      font-size: 20px;
+      line-height: 1.65;
+      letter-spacing: -.015em;
+      color: #474743;
+    }
+    .pillars {
+      margin-top: 82px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid #dddcd6;
+    }
+    .pillar {
+      min-height: 300px;
+      padding: 32px 34px 36px 0;
+      border-right: 1px solid #dddcd6;
+    }
+    .pillar + .pillar { padding-left: 34px; }
+    .pillar:last-child { border-right: 0; }
+    .pillar-index {
+      display: block;
+      margin-bottom: 76px;
+      color: #ed1c24;
+      font-size: 13px;
+      font-weight: 800;
+    }
+    .pillar img, .r-card img {
+      width: 64px;
+      height: 64px;
+      object-fit: contain;
+      margin-bottom: 18px;
+    }
+    .pillar h3 {
+      margin: 0 0 14px;
+      font-size: 32px;
+      letter-spacing: -.04em;
+    }
+    .pillar p {
+      margin: 0;
+      color: #70706b;
+      line-height: 1.6;
+    }
+    .rationale {
+      background: #111;
+      color: #fff;
+    }
+    .rationale-grid {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: 80px;
+      align-items: center;
+    }
+    .rationale-visual {
+      min-height: 620px;
+      border-radius: 40px;
+      background: #ed1c24;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      position: relative;
+    }
+    .rationale-visual img {
+      width: min(72%, 430px);
+      filter: drop-shadow(0 30px 60px rgba(0,0,0,.18));
+    }
+    .rationale-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 38px;
+    }
+    .r-card {
+      padding: 24px;
+      min-height: 178px;
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 24px;
+      background: rgba(255,255,255,.045);
+    }
+    .r-card strong {
+      display: block;
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+    .r-card p {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.55;
+      color: rgba(255,255,255,.58);
+    }
+    .colors { background: #f4f3ef; }
+    .colors-head {
+      display: grid;
+      grid-template-columns: 1fr .7fr;
+      gap: 64px;
+      align-items: end;
+      margin-bottom: 54px;
+    }
+    .swatches {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    .swatch {
+      min-height: 360px;
+      padding: 28px;
+      border-radius: 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid rgba(0,0,0,.08);
+    }
+    .swatch.red { background: #E61F23; color: white; }
+    .swatch.yellow { background: #FED902; color: #191919; }
+    .swatch.black { background: #2C2C2C; color: white; }
+    .swatch.white { background: #F2F2F2; color: #191919; }
+    .swatch-label {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      opacity: .62;
+    }
+    .swatch-hex {
+      margin: 0;
+      font-size: clamp(42px, 5vw, 78px);
+      line-height: .9;
+      letter-spacing: -.05em;
+      font-weight: 760;
+    }
+    .swatch-name {
+      margin: 10px 0 0;
+      font-size: 16px;
+      font-weight: 650;
+    }
+    .type {
+      background: #121212;
+      color: white;
+      padding-bottom: 130px;
+    }
+    .type-hero {
+      padding: 96px 0 42px;
+      border-bottom: 1px solid rgba(255,255,255,.12);
+    }
+    .type-word {
+      margin: 18px 0 0;
+      font-size: clamp(120px, 23vw, 360px);
+      line-height: .72;
+      letter-spacing: -.09em;
+      font-weight: 780;
+    }
+    .type-meta {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 72px;
+      padding-top: 46px;
+    }
+    .weights {
+      display: grid;
+      gap: 8px;
+    }
+    .weight-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 15px 0;
+      border-bottom: 1px solid rgba(255,255,255,.1);
+      font-size: 25px;
+    }
+    .weight-row small {
+      font-size: 12px;
+      color: rgba(255,255,255,.45);
+      text-transform: uppercase;
+      letter-spacing: .12em;
+    }
+    .scale {
+      background: #0a0a0a;
+      color: white;
+    }
+    .scale-row {
+      margin-top: 76px;
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 26px;
+      min-height: 280px;
+      padding-bottom: 34px;
+      border-bottom: 1px solid rgba(255,255,255,.15);
+    }
+    .scale-item {
+      text-align: center;
+      flex: 1;
+    }
+    .scale-item img {
+      margin: 0 auto 28px;
+      width: var(--size);
+      height: var(--size);
+      object-fit: contain;
+    }
+    .scale-item span {
+      font-size: 12px;
+      color: rgba(255,255,255,.5);
+      letter-spacing: .1em;
+    }
+    .variants {
+      background: #fff;
+    }
+    .variant-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: 56px;
+    }
+    .variant {
+      min-height: 430px;
+      border-radius: 30px;
+      border: 1px solid #e5e4df;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      background: #f7f6f2;
+    }
+    .variant-media {
+      flex: 1;
+      display: grid;
+      place-items: center;
+      padding: 46px 24px;
+      min-height: 340px;
+    }
+    .variant-media img {
+      width: min(76%, 260px);
+      filter: drop-shadow(0 22px 38px rgba(0,0,0,.12));
+    }
+    .variant-meta {
+      padding: 20px 22px 22px;
+      border-top: 1px solid rgba(0,0,0,.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .variant-meta strong { font-size: 16px; }
+    .variant-meta span {
+      font-size: 11px;
+      color: #898983;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    .variant.v-default .variant-media { background: #E61F23; }
+    .variant.v-light .variant-media { background: #f4f4f1; }
+    .variant.v-color .variant-media { background: linear-gradient(145deg,#f13438,#a80c11); }
+    .variant.v-dark .variant-media { background: radial-gradient(circle at 50% 15%,#27334b,#0d121d 68%); }
+    .exploration { background: #f4f3ef; }
+    .explore-head {
+      display: grid;
+      grid-template-columns: 1fr .7fr;
+      gap: 60px;
+      align-items: end;
+      margin-bottom: 48px;
+    }
+    .explore-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 12px;
+    }
+    .explore-cell {
+      aspect-ratio: 1;
+      border-radius: 24px;
+      display: grid;
+      place-items: center;
+      background: #fff;
+      border: 1px solid #e3e2dc;
+      overflow: hidden;
+    }
+    .explore-cell img {
+      width: 84%;
+      height: 84%;
+      object-fit: contain;
+    }
+    .digital {
+      background: #111;
+      color: white;
+    }
+    .digital-head {
+      display: grid;
+      grid-template-columns: 1fr .7fr;
+      gap: 64px;
+      align-items: end;
+      margin-bottom: 72px;
+    }
+    .phones {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 26px;
+      align-items: end;
+    }
+    .phone {
+      min-height: 570px;
+      display: grid;
+      place-items: end center;
+      border-radius: 34px;
+      background: linear-gradient(180deg,#1d1d1d,#111);
+      overflow: hidden;
+      padding: 28px 16px 0;
+      border: 1px solid rgba(255,255,255,.08);
+    }
+    .phone img {
+      max-height: 540px;
+      width: auto;
+      object-fit: contain;
+      filter: drop-shadow(0 22px 34px rgba(0,0,0,.4));
+    }
+    .social {
+      background: #f2f1ec;
+    }
+    .social-grid {
+      margin-top: 56px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .post {
+      background: #fff;
+      border-radius: 28px;
+      overflow: hidden;
+      border: 1px solid #dfded9;
+    }
+    .post-copy {
+      padding: 20px 22px 24px;
+    }
+    .post-copy strong { display: block; margin-bottom: 5px; }
+    .post-copy span { font-size: 13px; color: #777772; }
+    .outdoor {
+      background: #0c0c0c;
+      color: white;
+      padding: 0;
+    }
+    .outdoor-copy {
+      padding: 96px 0 48px;
+      display: grid;
+      grid-template-columns: 1fr .7fr;
+      gap: 60px;
+      align-items: end;
+    }
+    .outdoor-media {
+      width: 100%;
+      max-height: 780px;
+      overflow: hidden;
+      background: #111;
+    }
+    .outdoor-media img {
+      width: 100%;
+      height: min(58vw, 760px);
+      object-fit: cover;
+      object-position: center;
+    }
+    .merch {
+      background: #090909;
+      color: white;
+      padding: 106px 0 0;
+    }
+    .merch-grid {
+      display: grid;
+      grid-template-columns: .72fr 1.28fr;
+      gap: 66px;
+      align-items: center;
+    }
+    .merch-media {
+      margin-top: 64px;
+      background: #151515;
+      overflow: hidden;
+    }
+    .merch-media img {
+      width: 100%;
+      max-height: 720px;
+      object-fit: cover;
+      object-position: center;
+    }
+    .closing {
+      background: #fff;
+      padding: 112px 0;
+    }
+    .closing-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 72px;
+      align-items: start;
+    }
+    .closing p {
+      margin: 0;
+      color: #62625e;
+      font-size: 17px;
+      line-height: 1.75;
+    }
+    .footer {
+      padding: 30px 0 36px;
+      background: #fff;
+      border-top: 1px solid #e5e4df;
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: #7d7d77;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: none;
+    }
+    @media (max-width: 1024px) {
+      .hero-grid, .intro-grid, .rationale-grid, .colors-head, .type-meta,
+      .explore-head, .digital-head, .outdoor-copy, .merch-grid, .closing-grid {
+        grid-template-columns: 1fr;
+        gap: 38px;
+      }
+      .hero-icon {
+        width: 46vw;
+        opacity: .25;
+        top: 5vh;
+      }
+      .variant-grid { grid-template-columns: repeat(2, 1fr); }
+      .explore-grid { grid-template-columns: repeat(3, 1fr); }
+      .phones { grid-template-columns: repeat(2, 1fr); }
+      .social-grid { grid-template-columns: repeat(3, 1fr); }
+      .pillars { grid-template-columns: 1fr; border-top: 0; }
+      .pillar, .pillar + .pillar {
+        padding: 28px 0;
+        min-height: 0;
+        border-right: 0;
+        border-top: 1px solid #dddcd6;
+      }
+      .pillar-index { margin-bottom: 34px; }
+    }
+    @media (max-width: 680px) {
+      .wrap { width: min(100% - 28px, 1280px); }
+      .section { padding: 78px 0; }
+      .hero { min-height: 82vh; }
+      .hero-inner { padding: 64px 0 48px; }
+      .hero h1 { font-size: clamp(72px, 25vw, 118px); }
+      .hero-icon { width: 78vw; right: -22vw; top: 4vh; }
+      .intro-copy p { font-size: 17px; }
+      .rationale-visual { min-height: 420px; border-radius: 28px; }
+      .rationale-cards { grid-template-columns: 1fr; }
+      .swatches { grid-template-columns: 1fr; }
+      .swatch { min-height: 250px; }
+      .type-word { font-size: 34vw; }
+      .scale-row {
+        align-items: center;
+        overflow-x: auto;
+        justify-content: flex-start;
+        padding: 0 6px 28px;
+      }
+      .scale-item { min-width: 120px; }
+      .variant-grid, .phones, .social-grid { grid-template-columns: 1fr; }
+      .explore-grid { grid-template-columns: repeat(2, 1fr); }
+      .variant { min-height: 390px; }
+      .phone { min-height: 520px; }
+      .outdoor-media img { height: 78vw; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <header class="hero">
+    <img class="hero-icon" src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/logo-design-rationale/mascot.png?tr=w-720" alt="">
+    <div class="wrap hero-inner">
+      <a class="archive-back" href="/archive/">Back to Archive</a>
+      <div class="hero-grid">
+        <div>
+          <p class="kicker light">Visual identity / App concept</p>
+          <h1>TANGKAL</h1>
+          <p class="hero-sub">Kenali · Periksa · Lapor</p>
+        </div>
+        <p class="hero-copy">
+          A public-facing identity for digital scam prevention, built around a friendly
+          mascot named Kal and a simple three-step message: recognize the signs, verify
+          information, and report suspicious activity.
+        </p>
+      </div>
+      <div class="hero-rule"></div>
+      <div class="hero-meta">
+        <span>Identity</span>
+        <span>App icon system</span>
+        <span>Campaign application</span>
+        <span>Palti Sinaga</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="section intro">
+    <div class="wrap">
+      <div class="intro-grid reveal">
+        <div>
+          <p class="kicker">01 / Concept</p>
+          <h2 class="section-title">Prevention starts before the loss happens.</h2>
+        </div>
+        <div class="intro-copy">
+          <p>
+            TANGKAL comes from the Indonesian word “tangkal”, meaning to prevent, repel,
+            or avoid a threat. The name turns scam prevention into a direct and memorable action.
+          </p>
+          <p>
+            As an app concept, TANGKAL acts as a public gateway to information,
+            early verification, and reporting, while keeping the experience approachable
+            through a friendly visual character.
+          </p>
+        </div>
+      </div>
+
+      <div class="pillars reveal">
+        <article class="pillar">
+          <span class="pillar-index">01</span>
+          <img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/logo-konsep/Kenali.png?tr=w-144" alt="" loading="lazy" decoding="async">
+          <h3>Kenali</h3>
+          <p>Build awareness of scam signals and common fraud patterns before users take action.</p>
+        </article>
+        <article class="pillar">
+          <span class="pillar-index">02</span>
+          <img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/logo-konsep/Periksa.png?tr=w-144" alt="" loading="lazy" decoding="async">
+          <h3>Periksa</h3>
+          <p>Encourage people to verify accounts, phone numbers, links, and entity legitimacy.</p>
+        </article>
+        <article class="pillar">
+          <span class="pillar-index">03</span>
+          <img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/logo-konsep/Lapor.png?tr=w-144" alt="" loading="lazy" decoding="async">
+          <h3>Lapor</h3>
+          <p>Make reporting suspicious activity feel clear, accessible, and part of the prevention loop.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section rationale">
+    <div class="wrap rationale-grid">
+      <div class="rationale-visual reveal">
+        <img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/logo-design-rationale/mascot.png?tr=w-720" alt="Kal, the TANGKAL mascot" loading="lazy" decoding="async">
+      </div>
+      <div class="reveal">
+        <p class="kicker light">02 / Logo design rationale</p>
+        <h2 class="section-title">Serious purpose, friendlier expression.</h2>
+        <p class="lead light-text" style="margin-top:28px">
+          Kal turns a potentially intimidating anti-scam service into something easier
+          to approach. The character combines alertness, verification, and reporting
+          without making the interface feel rigid or overly institutional.
+        </p>
+
+        <div class="rationale-cards">
+          <div class="r-card">
+            <img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/logo-design-rationale/rounded-square.png?tr=w-144" alt="" loading="lazy" decoding="async">
+            <strong>Rounded square</strong>
+            <p>A simple app-native silhouette that stays recognizable at small sizes.</p>
+          </div>
+          <div class="r-card">
+            <img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/logo-design-rationale/open-eyes.png?tr=w-144" alt="" loading="lazy" decoding="async">
+            <strong>Open eyes</strong>
+            <p>Represents being observant, critical, and careful when checking information.</p>
+          </div>
+          <div class="r-card">
+            <img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/logo-design-rationale/alert-bubble.png?tr=w-144" alt="" loading="lazy" decoding="async">
+            <strong>Alert bubble</strong>
+            <p>Acts as both an early-warning symbol and a cue for communication and reporting.</p>
+          </div>
+          <div class="r-card">
+            <img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/logo-design-rationale/kal-smile.png?tr=w-144" alt="" loading="lazy" decoding="async">
+            <strong>Kal’s smile</strong>
+            <p>Softens the subject and supports a more comfortable educational experience.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section colors">
+    <div class="wrap">
+      <div class="colors-head reveal">
+        <div>
+          <p class="kicker">03 / Color system</p>
+          <h2 class="section-title">Alert first. Friendly second.</h2>
+        </div>
+        <p class="lead">
+          Red anchors the system around vigilance and action. Yellow adds a clear warning accent,
+          while neutral black and white support contrast across digital and campaign applications.
+        </p>
+      </div>
+
+      <div class="swatches reveal">
+        <article class="swatch red">
+          <span class="swatch-label">Main red</span>
+          <div>
+            <p class="swatch-hex">#E61F23</p>
+            <p class="swatch-name">Alert / Action</p>
+          </div>
+        </article>
+        <article class="swatch yellow">
+          <span class="swatch-label">Yellow</span>
+          <div>
+            <p class="swatch-hex">#FED902</p>
+            <p class="swatch-name">Warning accent</p>
+          </div>
+        </article>
+        <article class="swatch black">
+          <span class="swatch-label">Black</span>
+          <div>
+            <p class="swatch-hex">#2C2C2C</p>
+            <p class="swatch-name">Contrast / Type</p>
+          </div>
+        </article>
+        <article class="swatch white">
+          <span class="swatch-label">White</span>
+          <div>
+            <p class="swatch-hex">#F2F2F2</p>
+            <p class="swatch-name">Light surface</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="type">
+    <div class="wrap">
+      <div class="type-hero reveal">
+        <p class="kicker light">04 / Brand typeface</p>
+        <p class="type-word">Inter</p>
+      </div>
+      <div class="type-meta reveal">
+        <div>
+          <h2 class="section-title">Neutral enough for information. Clear enough for alerts.</h2>
+        </div>
+        <div class="weights">
+          <div class="weight-row" style="font-weight:700"><span>Bold</span><small>700</small></div>
+          <div class="weight-row" style="font-weight:600"><span>Semi Bold</span><small>600</small></div>
+          <div class="weight-row" style="font-weight:400"><span>Regular</span><small>400</small></div>
+          <div class="weight-row" style="font-weight:300"><span>Light</span><small>300</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section scale">
+    <div class="wrap reveal">
+      <p class="kicker light">05 / Scalability</p>
+      <h2 class="section-title">Built to stay readable from favicon to app icon.</h2>
+      <div class="scale-row">
+        <div class="scale-item"><img style="--size:17px" src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/logo-scalability/FINAL%20App%20Logo%20-%20iOS%20Liquid%202.png" alt="" loading="lazy" decoding="async"><span>17 PX</span></div>
+        <div class="scale-item"><img style="--size:32px" src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/logo-scalability/FINAL%20App%20Logo%20-%20iOS%20Liquid%202-1.png" alt="" loading="lazy" decoding="async"><span>32 PX</span></div>
+        <div class="scale-item"><img style="--size:48px" src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/logo-scalability/FINAL%20App%20Logo%20-%20iOS%20Liquid%202-2.png" alt="" loading="lazy" decoding="async"><span>48 PX</span></div>
+        <div class="scale-item"><img style="--size:64px" src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/logo-scalability/FINAL%20App%20Logo%20-%20iOS%20Liquid%202-3.png" alt="" loading="lazy" decoding="async"><span>64 PX</span></div>
+        <div class="scale-item"><img style="--size:96px" src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/logo-scalability/FINAL%20App%20Logo%20-%20iOS%20Liquid%202-4.png" alt="" loading="lazy" decoding="async"><span>96 PX</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section variants">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="kicker">06 / Icon system</p>
+        <h2 class="section-title">One character, adapted across interface modes.</h2>
+      </div>
+      <div class="variant-grid reveal">
+        <article class="variant v-default">
+          <div class="variant-media"><img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/icon-system/logo-default.png?tr=w-600" alt="TANGKAL default icon" loading="lazy" decoding="async"></div>
+          <div class="variant-meta"><strong>Default</strong><span>Primary</span></div>
+        </article>
+        <article class="variant v-light">
+          <div class="variant-media"><img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/icon-system/logo-light.png?tr=w-600" alt="TANGKAL light icon" loading="lazy" decoding="async"></div>
+          <div class="variant-meta"><strong>Light</strong><span>Bright UI</span></div>
+        </article>
+        <article class="variant v-color">
+          <div class="variant-media"><img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/icon-system/logo-color.png?tr=w-600" alt="TANGKAL color icon" loading="lazy" decoding="async"></div>
+          <div class="variant-meta"><strong>Color</strong><span>Adaptive</span></div>
+        </article>
+        <article class="variant v-dark">
+          <div class="variant-media"><img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/icon-system/logo-dark.png?tr=w-600" alt="TANGKAL dark icon" loading="lazy" decoding="async"></div>
+          <div class="variant-meta"><strong>Dark</strong><span>Dark UI</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section exploration">
+    <div class="wrap">
+      <div class="explore-head reveal">
+        <div>
+          <p class="kicker">07 / Exploration</p>
+          <h2 class="section-title">Finding the balance between warning and warmth.</h2>
+        </div>
+        <p class="lead">
+          Early directions tested shields, speech bubbles, faces, badges, and warning symbols
+          before the final character system was simplified around Kal.
+        </p>
+      </div>
+      <div class="explore-grid reveal">
+        <div class="explore-cell"><img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/exploration/logo-exploration-01.png?tr=w-480" alt="Logo exploration 1" loading="lazy" decoding="async"></div>
+        <div class="explore-cell"><img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/exploration/logo-exploration-02.png?tr=w-480" alt="Logo exploration 2" loading="lazy" decoding="async"></div>
+        <div class="explore-cell"><img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/exploration/logo-exploration-03.png?tr=w-480" alt="Logo exploration 3" loading="lazy" decoding="async"></div>
+        <div class="explore-cell"><img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/exploration/logo-exploration-04.png?tr=w-480" alt="Logo exploration 4" loading="lazy" decoding="async"></div>
+        <div class="explore-cell"><img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/exploration/logo-exploration-05.png?tr=w-480" alt="Logo exploration 5" loading="lazy" decoding="async"></div>
+        <div class="explore-cell"><img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/exploration/logo-exploration-06.png?tr=w-480" alt="Logo exploration 6" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section digital">
+    <div class="wrap">
+      <div class="digital-head reveal">
+        <div>
+          <p class="kicker light">08 / Digital application</p>
+          <h2 class="section-title">Designed to live inside the everyday mobile environment.</h2>
+        </div>
+        <p class="lead light-text">
+          The identity extends from the app icon into notifications, home screens,
+          profile surfaces, and product interface touchpoints.
+        </p>
+      </div>
+      <div class="phones reveal">
+        <div class="phone"><img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/digital-application/Digital-application-3.png?tr=w-480" alt="TANGKAL notifications on a phone" loading="lazy" decoding="async"></div>
+        <div class="phone"><img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/digital-application/Digital-application-2.png?tr=w-480" alt="TANGKAL app store listing" loading="lazy" decoding="async"></div>
+        <div class="phone"><img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/digital-application/Digital-application-1.png?tr=w-480" alt="TANGKAL icon on a darker home screen" loading="lazy" decoding="async"></div>
+        <div class="phone"><img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/digital-application/Digital-application-4.png?tr=w-480" alt="TANGKAL icon on a brighter home screen" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section social">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="kicker">09 / Awareness campaign</p>
+        <h2 class="section-title">A visual language that can teach, remind, and prompt action.</h2>
+      </div>
+      <div class="social-grid reveal">
+        <article class="post">
+          <div class="post-copy"><strong>Kenali. Periksa. Lapor.</strong><span>Campaign introduction</span></div>
+        </article>
+        <article class="post">
+          <div class="post-copy"><strong>Cek dulu sebelum transfer.</strong><span>Preventive reminder</span></div>
+        </article>
+        <article class="post">
+          <div class="post-copy"><strong>Kalau ragu, lapor.</strong><span>Reporting prompt</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="outdoor">
+    <div class="wrap outdoor-copy reveal">
+      <div>
+        <p class="kicker light">10 / Public touchpoint</p>
+        <h2 class="section-title">Scaled for public awareness beyond the screen.</h2>
+      </div>
+      <p class="lead light-text">
+        The identity keeps the same direct red, bold messaging, and friendly mascot language
+        when applied to larger public campaign formats.
+      </p>
+    </div>
+    <div class="outdoor-media reveal">
+      <img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/public-touchpoint/Public-touchpoint.png?tr=w-1920" alt="TANGKAL outdoor campaign mockup" loading="lazy" decoding="async">
+    </div>
+  </section>
+
+  <section class="merch">
+    <div class="wrap">
+      <div class="merch-grid reveal">
+        <div>
+          <p class="kicker light">11 / Brand extension</p>
+          <h2 class="section-title">The system stays recognizable on physical materials.</h2>
+        </div>
+        <p class="lead light-text">
+          Red, black, white, and Kal provide enough flexibility for notebooks,
+          lanyards, tumblers, tote bags, and other campaign merchandise without changing the core identity.
+        </p>
+      </div>
+    </div>
+    <div class="merch-media reveal">
+      <img src="https://ik.imagekit.io/gorat/gorat/tangkal-assets/Brand-extension/Brand-extension.png?tr=w-1920" alt="TANGKAL merchandise showcase" loading="lazy" decoding="async">
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap closing-grid reveal">
+      <div>
+        <p class="kicker">12 / Closing</p>
+        <h2 class="section-title">A protection identity that feels easier to approach.</h2>
+      </div>
+      <p>
+        TANGKAL and Kal were developed as a proposed identity for digital financial scam prevention.
+        The final direction came through exploration and refinement of the character form, expression,
+        composition, and color. The system is intended to remain consistent across app icons,
+        websites, educational materials, and public campaigns.
+      </p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>TANGKAL Visual Identity</span>
+      <span>Designed by Palti Sinaga</span>
+    </div>
+  </footer>
+</div>
+
+<script is:inline>
+  const items = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  items.forEach((item) => observer.observe(item));
+</script>
+</body>
+</html>

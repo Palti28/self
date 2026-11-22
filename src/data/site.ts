@@ -310,6 +310,8 @@ export const SITE = {
      and scroll in the viewer. The first `featured.archive` items appear on home.
      project links an item to a case study. */
   shots: [
+    { title: "TANGKAL", tag: "Brand", ratio: "4/3",
+      src: "/archive/tangkal/cover.webp", href: "/archive/tangkal/" },
     { title: { en: "Roha brand language and design system", id: "Bahasa brand dan design system Roha" }, tag: "Brand",
       src: "https://ik.imagekit.io/gorat/gorat/archive/roha-brand-lang.png",
       href: "https://www.rohaworks.com/work/roha-design-system/" },

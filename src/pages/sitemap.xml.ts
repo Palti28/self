@@ -2,7 +2,7 @@ import type { APIRoute } from "astro";
 import { projects } from "../lib/content";
 
 /* The site is English only. */
-const pages = ["/", "/work/", "/archive/", ...projects.map((p) => `/work/${p.slug}/`)];
+const pages = ["/", "/work/", "/archive/", "/archive/tangkal/", ...projects.map((p) => `/work/${p.slug}/`)];
 
 export const GET: APIRoute = ({ site }) => {
   const abs = (p: string) => new URL(p, site).href;
