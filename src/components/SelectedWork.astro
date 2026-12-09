@@ -9,6 +9,7 @@ interface Props { projects: any[]; lang: Lang }
 const { projects, lang } = Astro.props;
 const t = useT(lang);
 const tr = (v: any) => L(v, lang);
+const isPrimaryFact = (label: any) => ["Role", "Scope"].includes(L(label, "en"));
 
 // "years": the Timeline fact when a project has one (e.g. 2019 to 2023), otherwise its year.
 const years = (p: any) => {
@@ -33,11 +34,13 @@ const items = projects.map((p, i) => ({
       <span class="ledger__n tab" aria-hidden="true">{p.n}</span>
       <div class="ledger__body">
         <p class="ledger__kicker">{p.category} &middot; <span class="tab">{p.years}</span></p>
-        <h3 class="ledger__title"><a href={p.href}>{p.title}</a></h3>
+        <h3 class="ledger__title">
+          <a href={p.href}>{p.title}<span class="ledger__arrow" aria-hidden="true">&rarr;</span></a>
+        </h3>
         <p class="ledger__desc">{p.subtitle}</p>
         <dl class="ledger__facts" aria-label={t("work.facts")}>
           {(p.lead || p.facts || []).map(([k, v]: any) => (
-            <div>
+            <div class:list={[!isPrimaryFact(k) && "ledger__fact--secondary"]}>
               <dt>{tr(k)}</dt>
               <dd>
                 {v && typeof v === "object" && v.href
