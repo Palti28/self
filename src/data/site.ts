@@ -17,7 +17,7 @@ export const SITE = {
 
   /* How many items the home page shows before "View all".
      The full lists live at /work and /archive. */
-  featured: { work: 4, archive: 12 },
+  featured: { work: 4, archive: 6 },
 
   /* Home "Selected work" ledger, in the order listed. Projects with a cover image get the
      large entry (image + facts); the others are shorter rows. */
@@ -78,8 +78,8 @@ export const SITE = {
       ],
       facts: [
         [{ en: "Role", id: "Peran" }, "Product designer"],
-        [{ en: "Timeline", id: "Periode" }, { en: "2019 to 2023", id: "2019 hingga 2023" }],
         [{ en: "Scope", id: "Cakupan" }, "Foundations and 25 component families"],
+        [{ en: "Timeline", id: "Periode" }, { en: "2019 to 2023", id: "2019 hingga 2023" }],
         [{ en: "Tool", id: "Perangkat" }, "Figma, variants and styles"]
       ],
       /* Case study copy and images come from the DOKU Design System sheet (Figma library v1.0.0). */
@@ -198,8 +198,8 @@ export const SITE = {
       link: null,
       facts: [
         [{ en: "Role", id: "Peran" }, "Product designer"],
-        [{ en: "Type", id: "Jenis" }, "Food delivery app"],
         [{ en: "Scope", id: "Cakupan" }, "From search to delivery tracking"],
+        [{ en: "Type", id: "Jenis" }, "Food delivery app"],
         [{ en: "Tool", id: "Perangkat" }, "Figma"]
       ],
       body: [
@@ -286,27 +286,8 @@ export const SITE = {
     { title: { en: "Indonesia's crypto trading ecosystem", id: "Ekosistem perdagangan kripto Indonesia" }, tag: "Writing",
       src: "https://ik.imagekit.io/gorat/gorat/archive/article-crypto-ina-read.png",
       href: "https://medium.com/@paltigcsinaga/ekosistem-perdagangan-kripto-indonesia-556caafcc520" },
-    { title: { en: "Currency color ramp", id: "Ramp warna Currency" }, tag: "System", project: "currency", ratio: "4/5", mockup: "ramp", src: null },
-    /* TODO: re-enable with real MyASN images
-    { title: { en: "MyASN home", id: "Beranda MyASN" }, tag: "Mobile", project: "myasn", ratio: "9/16", mockup: "mobile", src: null },
-    */
-    { title: { en: "Merchant settlement report", id: "Laporan settlement merchant" }, tag: "Product", project: "currency", ratio: "4/3", mockup: "chart", src: null },
-    { title: { en: "Merchant dashboard, full page", id: "Dashboard merchant, halaman penuh" }, tag: "Product", project: "currency", ratio: "1440/4100", mockup: "console", src: null },
-    { title: { en: "Button and input specs", id: "Spesifikasi tombol dan input" }, tag: "System", project: "currency", ratio: "1/1", mockup: "system", src: null },
-    { title: { en: "KYC onboarding form", id: "Formulir onboarding KYC" }, tag: "Product", ratio: "3/4", mockup: "form", src: null },
-    { title: { en: "Roha wordmark", id: "Wordmark Roha" }, tag: "Brand", ratio: "3/2", mockup: "type", src: null },
     { title: { en: "Loka home", id: "Beranda Loka" }, tag: "Mobile", project: "loka", ratio: "10/21", src: "/work/loka/screen-home.webp" },
-    /* TODO: re-enable with real MyASN images
-    { title: { en: "Leave request flow", id: "Alur pengajuan cuti" }, tag: "Mobile", project: "myasn", ratio: "9/16", mockup: "mobile", src: null },
-    */
-    { title: { en: "Payment link checkout", id: "Checkout payment link" }, tag: "Product", ratio: "2/3", mockup: "form", src: null },
-    { title: { en: "Neutral palette, dark", id: "Palet netral, gelap" }, tag: "System", project: "currency", ratio: "1/1", mockup: "ramp", src: null },
-    { title: { en: "Loka delivery tracking", id: "Pelacakan pesanan Loka" }, tag: "Mobile", project: "loka", ratio: "10/21", src: "/work/loka/screen-tracking.webp" },
-    { title: { en: "Studio site hero", id: "Hero situs studio" }, tag: "Brand", ratio: "5/4", mockup: "type", src: null },
-    /* TODO: re-enable with real MyASN images
-    { title: { en: "Document viewer", id: "Penampil dokumen" }, tag: "Mobile", project: "myasn", ratio: "1170/2532", mockup: "mobile", src: null },
-    */
-    { title: { en: "Loading state motion study", id: "Studi motion loading state" }, tag: "Motion", ratio: "4/3", mockup: "motion", video: null, src: null }
+    { title: { en: "Loka delivery tracking", id: "Pelacakan pesanan Loka" }, tag: "Mobile", project: "loka", ratio: "10/21", src: "/work/loka/screen-tracking.webp" }
   ],
 
   socials: [
