@@ -45,10 +45,34 @@ export const SITE = {
     }
   ],
   capabilities: [
-    { name: { en: "Product Design", id: "Desain Produk" }, note: { en: "Research, user flows, and screen design through release", id: "Riset, alur, dan detail antarmuka hingga rilis" } },
-    { name: "Design Systems", note: { en: "Shared styles, reusable components, and usage guidelines", id: "Token, API komponen, dokumentasi, tata kelola" } },
-    { name: { en: "Frontend Development", id: "Arsitektur Frontend" }, note: { en: "Web interfaces in Vue and Astro, with reusable components and CSS", id: "CSS skala besar, Astro, pustaka komponen" } },
-    { name: { en: "Regulatory Tech", id: "Teknologi Regulasi" }, note: { en: "Tools for reviewing records and tracking decisions", id: "Perangkat pengawasan dan UX yang siap kepatuhan" } }
+    {
+      name: { en: "Product Design", id: "Desain Produk" },
+      note: {
+        en: "I can help you figure out what to build first, then turn that idea into screens you can put in front of users. If you already have a product and people keep getting stuck at the same step, I can review that flow and prototype a fix with your team.",
+        id: "Riset, alur, dan detail antarmuka hingga rilis"
+      }
+    },
+    {
+      name: "Design Systems",
+      note: {
+        en: "When the same form looks and behaves differently across your product, I can help your team agree on a pattern everyone can reuse. I build design systems from scratch and improve existing ones, with shared Figma components, tokens for web and mobile, and guidelines that show when to use each pattern.",
+        id: "Token, API komponen, dokumentasi, tata kelola"
+      }
+    },
+    {
+      name: { en: "Frontend Development", id: "Arsitektur Frontend" },
+      note: {
+        en: "I can build your site in Vue or Astro from a Figma design, or help you add a page to a site you already have. I write the CSS for desktop and mobile and make recurring sections reusable, so you can build the next page without starting from scratch.",
+        id: "CSS skala besar, Astro, pustaka komponen"
+      }
+    },
+    {
+      name: { en: "Regulatory Tech", id: "Teknologi Regulasi" },
+      note: {
+        en: "My work in financial supervision has shown me how easy it is to lose track of a review across spreadsheets and email threads. I can help you design a tool where your team can check the source records, see which cases still need attention, and find the reasoning behind a decision.",
+        id: "Perangkat pengawasan dan UX yang siap kepatuhan"
+      }
+    }
   ],
   highlights: [
     { when: "DOKU", text: { en: "I spent four and a half years at DOKU as a product designer.", id: "Saya bekerja selama empat setengah tahun di DOKU sebagai desainer produk." } },

@@ -486,15 +486,24 @@ body { transition: background-color 220ms var(--ease), color 220ms var(--ease); 
 .bio + .bio { color: var(--ink-2); }
 .bio-group { display: flex; flex-direction: column; gap: 20px; }
 .block-title { margin-bottom: 14px; }
+.caps-title { margin-top: 0; }
 .caps, .highs { margin: 0; padding: 0; list-style: none; }
-.caps li, .highs li {
-  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: baseline;
-  padding-block: 16px; border-top: 1px solid var(--line);
-}
+.caps li, .highs li { border-top: 1px solid var(--line); }
 .caps li:last-child, .highs li:last-child { border-bottom: 1px solid var(--line); }
-.caps strong { font-size: 18px; font-weight: 500; letter-spacing: -.015em; }
-.caps span { font-size: 14.5px; color: var(--ink-2); }
-.highs li { grid-template-columns: 7.5rem minmax(0, 1fr); }
+.caps summary {
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  padding-block: 16px; cursor: pointer;
+  font-size: 18px; font-weight: 500; letter-spacing: -.015em;
+}
+.caps summary::-webkit-details-marker { display: none; }
+.caps__indicator { flex: none; width: 1em; text-align: center; color: var(--ink-2); }
+.caps__indicator::before { content: "+"; }
+.caps details[open] .caps__indicator::before { content: "−"; }
+.caps p { margin: 0 0 16px; max-width: 65ch; font-size: 14.5px; color: var(--ink-2); }
+.highs li {
+  display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 16px; align-items: baseline;
+  padding-block: 16px;
+}
 .highs .when { font-family: var(--mono); font-size: 12px; color: var(--ink-2); }
 .highs p { margin: 0; font-size: 15.5px; color: var(--ink); text-wrap: pretty; }
 
@@ -630,7 +639,6 @@ body { transition: background-color 220ms var(--ease), color 220ms var(--ease); 
   .shot__zoom { display: none; }
   .cards { row-gap: 56px; }
   .cards > * { grid-column: 1 / -1 !important; margin-top: 0 !important; }
-  .caps li { grid-template-columns: 1fr; gap: 4px; }
   .highs li { grid-template-columns: 1fr; gap: 4px; }
   .legal { flex-direction: column; }
 }

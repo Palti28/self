@@ -137,8 +137,20 @@ const wall = shotsOf(shots.slice(0, SITE.featured.archive), lang);
         <div class="about__right">
           <div class="bio-group">{SITE.bio.map((b) => <p class="bio">{L(b, lang)}</p>)}</div>
           <div>
-            <div class="label block-title">{t("about.caps")}</div>
-            <ul class="caps">{SITE.capabilities.map((c) => <li><strong>{L(c.name, lang)}</strong><span>{L(c.note, lang)}</span></li>)}</ul>
+            <h3 class="label block-title caps-title">{t("about.caps")}</h3>
+            <ul class="caps">
+              {SITE.capabilities.map((c) => (
+                <li>
+                  <details>
+                    <summary>
+                      <span>{L(c.name, lang)}</span>
+                      <span class="caps__indicator" aria-hidden="true"></span>
+                    </summary>
+                    <p>{L(c.note, lang)}</p>
+                  </details>
+                </li>
+              ))}
+            </ul>
           </div>
           <div>
             <div class="label block-title">{t("about.highs")}</div>

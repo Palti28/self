@@ -15,7 +15,7 @@ export const UI: Record<"en" | "id", Record<string, string>> = {
     "archive.label": "Archive", "archive.title": "Explorations and experiments", "archive.more": "View full archive",
     "archive.showing": "{n} of {total}", "archive.filter": "Filter explorations",
     "about.label": "Profile", "about.title": "How regulation shapes my design work",
-    "about.caps": "Disciplines", "about.highs": "Selected highlights",
+    "about.caps": "How I can help", "about.highs": "Selected highlights",
     "contact.label": "Contact", "contact.title": "Have a product that needs a system? <span>Let&rsquo;s build it.</span>",
     "copy.idle": "Copy email", "copy.done": "Copied", "copy.select": "Press Ctrl+C",
     "copy.note": "Replies within two working days, Jakarta time.",
