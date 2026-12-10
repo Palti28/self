@@ -6,7 +6,7 @@ export const UI: Record<"en" | "id", Record<string, string>> = {
     "theme.aria": "Color theme", "theme.light": "Light theme", "theme.dark": "Dark theme", "theme.system": "Match device theme",
     "theme.lightT": "Light", "theme.darkT": "Dark", "theme.systemT": "Device",
     "hero.portfolio": "Portfolio", "hero.eyebrow": "Selected work, profile, contact",
-    "hero.l1": "Hi, I’m Gorat.", "hero.l2": "I’m a product", "hero.l3": "designer.",
+    "hero.l1": "Hi, I’m Palti.", "hero.l2": "I’m a product", "hero.l3": "designer.",
     "badge.based": "Based", "badge.local": "Local", "badge.now": "Now",
     "cue": "Selected work",
     "work.label": "Index", "work.title": "Selected work", "work.layout": "Work layout", "work.more": "View all work",

@@ -806,17 +806,10 @@ body { transition: background-color 220ms var(--ease), color 220ms var(--ease); 
    html.motion is set in <head> only when the visitor allows motion; reveal.ts adds .is-in.
    Keep the reveal selector list in sync with REVEAL in src/scripts/reveal.ts. */
 @keyframes rvIn { from { opacity: 0; transform: translate3d(0, 18px, 0); } }
-@keyframes heroLine { from { opacity: 0; transform: translate3d(0, .28em, 0); filter: blur(8px); } }
+::highlight(hero-untyped) { color: transparent; }
 
 html.motion .hero__eyebrow { animation: rvIn 700ms var(--ease-out) 40ms backwards; }
-html.motion .display span { animation: heroLine 1000ms var(--ease-out) backwards; }
-html.motion .display span:nth-child(1) { animation-delay: 120ms; }
-html.motion .display span:nth-child(2) { animation-delay: 220ms; }
-html.motion .display span:nth-child(3) { animation-delay: 320ms; }
 html.motion .badge { animation: rvIn 800ms var(--ease-out) 560ms backwards; }
-html.motion .hero__foot > * { animation: rvIn 800ms var(--ease-out) 620ms backwards; }
-html.motion .hero__foot > :nth-child(2) { animation-delay: 700ms; }
-html.motion .hero__foot > :nth-child(3) { animation-delay: 780ms; }
 @media (min-width: 1100px) {
   html.motion .badge { animation: rvIn 800ms var(--ease-out) 560ms backwards, drift 7s ease-in-out 1.4s infinite; }
 }
